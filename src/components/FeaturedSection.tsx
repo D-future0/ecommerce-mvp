@@ -14,11 +14,11 @@ interface FeaturedSectionProps {
 }
 
 const themeClasses = {
-  purple: "bg-violet-50 border-violet-200 text-violet-900",
-  rose: "bg-rose-50 border-rose-200 text-rose-900",
-  slate: "bg-slate-100 border-slate-200 text-slate-900",
-  emerald: "bg-emerald-50 border-emerald-200 text-emerald-900",
-  gold: "bg-amber-50 border-amber-200 text-amber-900",
+  purple: "bg-white",
+  rose: "bg-[#f7f2ee]",
+  slate: "bg-neutral-100",
+  emerald: "bg-[#f3f6f1]",
+  gold: "bg-[#f8f2e6]",
 };
 
 export async function FeaturedSection({ title = "Featured category", collectionSlug, products, theme = "purple", displayMode = "grid", image }: FeaturedSectionProps = {}) {
@@ -28,16 +28,19 @@ export async function FeaturedSection({ title = "Featured category", collectionS
   if (!list.length) return null;
 
   return (
-    <section className={`mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 ${themeClasses[theme]}`}>
-      <div className="rounded-2xl border p-4 sm:p-6">
-        <div className="flex items-center justify-between gap-4">
+    <section className={`px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${themeClasses[theme]}`}>
+      <div className="mx-auto max-w-[1440px]">
+        <div className="flex items-end justify-between border-b border-black pb-5">
           <div className="flex items-center gap-3">
             {image && <img src={image} alt="" className="h-12 w-12 rounded-full object-cover" />}
-            <h2 className="font-serif text-2xl">{title}</h2>
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-neutral-500">Shop the latest</p>
+              <h2 className="mt-2 text-3xl font-semibold uppercase tracking-[-0.04em] sm:text-5xl">{title}</h2>
+            </div>
           </div>
           {collectionSlug && (
-            <Link href={`/collection/${collectionSlug}`} className="shrink-0 text-sm underline underline-offset-4">
-              View all
+            <Link href={`/collection/${collectionSlug}`} className="hidden items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] sm:flex">
+              View all <span aria-hidden="true">→</span>
             </Link>
           )}
         </div>
@@ -50,7 +53,7 @@ export async function FeaturedSection({ title = "Featured category", collectionS
             ))}
           </div>
         ) : (
-          <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4">
+          <div className="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-5 md:grid-cols-4">
             {list.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
