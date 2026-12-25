@@ -22,7 +22,7 @@ const trendCards = [
     label: "The denim room",
     href: "/collection/everyday-denim",
     image:
-      "https://images.unsplash.com/photo-1543076659-5739a01b7c35?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1538329972958-465d6d2144ed?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   },
   {
     title: "The Set Edit",
