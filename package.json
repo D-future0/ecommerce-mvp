@@ -12,6 +12,7 @@
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate deploy",
     "db:reset-seed": "tsx src/scripts/reset-neon.ts",
+    "db:seed-landing": "tsx src/scripts/seed-landing-collections.ts",
     "migrate:mongodb": "prisma generate && tsx src/scripts/migrate-mongodb-to-postgres.ts"
   },
   "dependencies": {

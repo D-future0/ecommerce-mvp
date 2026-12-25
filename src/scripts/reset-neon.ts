@@ -33,6 +33,10 @@ async function main() {
     stdio: "inherit",
     env: { ...process.env, DATABASE_URL: directUrl },
   });
+  execSync("pnpm run db:seed-landing", {
+    stdio: "inherit",
+    env: { ...process.env, DATABASE_URL: directUrl },
+  });
 }
 
 main().catch((error: unknown) => {

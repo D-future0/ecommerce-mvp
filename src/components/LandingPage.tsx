@@ -6,28 +6,28 @@ const trendCards = [
   {
     title: "Soft Structure",
     label: "The tailoring edit",
-    href: "/search",
+    href: "/collection/soft-structure",
     image:
       "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85",
   },
   {
     title: "After Dark",
     label: "Occasion dressing",
-    href: "/search",
+    href: "/collection/after-dark",
     image:
       "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85",
   },
   {
     title: "Everyday Denim",
     label: "The denim room",
-    href: "/search",
+    href: "/collection/everyday-denim",
     image:
       "https://images.unsplash.com/photo-1543076659-5739a01b7c35?auto=format&fit=crop&w=900&q=85",
   },
   {
     title: "The Set Edit",
     label: "Two-piece energy",
-    href: "/search",
+    href: "/collection/the-set-edit",
     image:
       "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85",
   },
@@ -36,37 +36,37 @@ const trendCards = [
 const categoryCards = [
   {
     title: "New In",
-    href: "/search",
+    href: "/collection/new-in",
     image:
       "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1100&q=85",
   },
   {
     title: "Dresses",
-    href: "/search",
+    href: "/collection/dresses",
     image:
       "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1100&q=85",
   },
   {
     title: "Denim",
-    href: "/search",
+    href: "/collection/denim",
     image:
       "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1100&q=85",
   },
   {
     title: "Occasion",
-    href: "/search",
+    href: "/collection/occasion",
     image:
       "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1100&q=85",
   },
   {
     title: "Sets",
-    href: "/search",
+    href: "/collection/sets",
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85",
   },
   {
     title: "Accessories",
-    href: "/search",
+    href: "/collection/accessories",
     image:
       "https://images.unsplash.com/photo-1523779917675-b6ed3a42a561?auto=format&fit=crop&w=1100&q=85",
   },
@@ -76,28 +76,28 @@ const editCards = [
   {
     title: "The Everyday Edit",
     label: "Wear it on repeat",
-    href: "/search",
+    href: "/collection/the-everyday-edit",
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",
   },
   {
     title: "The Curve Edit",
     label: "Confident silhouettes",
-    href: "/search",
+    href: "/collection/the-curve-edit",
     image:
       "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85",
   },
   {
     title: "The Active Edit",
     label: "Made to move",
-    href: "/search",
+    href: "/collection/the-active-edit",
     image:
       "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85",
   },
   {
     title: "The Occasion Edit",
     label: "For the big plans",
-    href: "/search",
+    href: "/collection/the-occasion-edit",
     image:
       "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=85",
   },
@@ -107,21 +107,21 @@ const promotionCards = [
   {
     title: "The new season",
     eyebrow: "Fresh silhouettes",
-    href: "/search",
+    href: "/collection/the-new-season",
     image:
       "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=90",
   },
   {
     title: "Weekend ready",
     eyebrow: "Easy layers",
-    href: "/search",
+    href: "/collection/weekend-ready",
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=90",
   },
   {
     title: "After dark",
     eyebrow: "The occasion edit",
-    href: "/search",
+    href: "/collection/after-dark",
     image:
       "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1200&q=90",
   },
