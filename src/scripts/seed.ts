@@ -30,6 +30,24 @@ type SeedCategory = {
   subcategories?: string[];
 };
 
+const catalogImages = [
+  "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1543076659-5739a01b7c35?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=85",
+  "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1200&q=85",
+];
+
+function productImages(slug: string) {
+  const hash = [...slug].reduce((value, character) => value + character.charCodeAt(0), 0);
+  const first = hash % catalogImages.length;
+  const second = (first + 3) % catalogImages.length;
+  return [catalogImages[first], catalogImages[second]];
+}
+
 const topLevelCollections: SeedCategory[] = [
   {
     slug: "everyday-essentials",
@@ -533,6 +551,7 @@ async function main() {
       for (const product of categorySeed.products ?? []) {
         const productData = {
           ...product,
+          images: product.images.length > 0 ? product.images : productImages(product.slug),
           category: category.id,
           currency: "NGN",
         };
@@ -568,6 +587,7 @@ async function main() {
       for (const product of collectionSeed.products ?? []) {
         const productData = {
           ...product,
+          images: product.images.length > 0 ? product.images : productImages(product.slug),
           category: unisexCategory.id,
           currency: "NGN",
         };

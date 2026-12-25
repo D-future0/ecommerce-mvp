@@ -103,6 +103,30 @@ const editCards = [
   },
 ];
 
+const promotionCards = [
+  {
+    title: "The new season",
+    eyebrow: "Fresh silhouettes",
+    href: "/search",
+    image:
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=90",
+  },
+  {
+    title: "Weekend ready",
+    eyebrow: "Easy layers",
+    href: "/search",
+    image:
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=90",
+  },
+  {
+    title: "After dark",
+    eyebrow: "The occasion edit",
+    href: "/search",
+    image:
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1200&q=90",
+  },
+];
+
 export function LandingHero() {
   return (
     <section className="relative min-h-[72svh] overflow-hidden bg-neutral-950 text-white">
@@ -162,6 +186,85 @@ export function LandingBenefits() {
             </div>
           </div>
         ))}
+      </div>
+    </section>
+  );
+}
+
+export function LandingPromotions() {
+  return (
+    <section className="bg-white px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+      <div className="mx-auto max-w-[1440px]">
+        <div className="flex items-end justify-between border-b border-black pb-5">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-neutral-500">
+              The latest stories
+            </p>
+            <h2 className="mt-2 text-3xl font-semibold uppercase tracking-[-0.04em] sm:text-5xl">
+              Discover the edit
+            </h2>
+          </div>
+          <Link
+            href="/search"
+            className="hidden items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] sm:flex"
+          >
+            Shop all <ArrowRight size={14} />
+          </Link>
+        </div>
+
+        <div className="mt-8 grid gap-5 lg:grid-cols-2">
+          <Link
+            href={promotionCards[0].href}
+            className="group relative min-h-[32rem] overflow-hidden bg-neutral-900 text-white lg:min-h-[42rem]"
+          >
+            <Image
+              src={promotionCards[0].image}
+              alt=""
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover transition duration-700 group-hover:scale-[1.03]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 p-8 sm:p-10">
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-white/70">
+                {promotionCards[0].eyebrow}
+              </p>
+              <h3 className="mt-3 text-4xl font-semibold uppercase leading-none tracking-[-0.045em] sm:text-6xl">
+                {promotionCards[0].title}
+              </h3>
+              <span className="mt-6 inline-flex items-center gap-2 border-b border-white pb-2 text-xs font-semibold uppercase tracking-[0.16em]">
+                Shop the story <ArrowRight size={14} />
+              </span>
+            </div>
+          </Link>
+
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
+            {promotionCards.slice(1).map((card) => (
+              <Link
+                key={card.title}
+                href={card.href}
+                className="group relative min-h-[20rem] overflow-hidden bg-neutral-900 text-white"
+              >
+                <Image
+                  src={card.image}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1024px) 50vw, 50vw"
+                  className="object-cover transition duration-700 group-hover:scale-[1.03]"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/70">
+                    {card.eyebrow}
+                  </p>
+                  <h3 className="mt-2 text-2xl font-semibold uppercase leading-tight tracking-[-0.035em] sm:text-4xl">
+                    {card.title}
+                  </h3>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

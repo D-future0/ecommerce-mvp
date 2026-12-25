@@ -34,12 +34,12 @@ export async function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/95 backdrop-blur">
       <div className="bg-black px-4 py-2 text-center text-[10px] font-semibold uppercase tracking-[0.18em] text-white sm:text-xs">
-        Complimentary delivery on orders over $100
+        Complimentary delivery on orders over ₦100,000
       </div>
       <div className="mx-auto max-w-[1440px] px-5 py-4 sm:px-8 lg:px-12">
         <div className="flex items-center justify-between gap-6">
           <Link href="/" className="text-2xl font-semibold uppercase tracking-[0.24em] text-black">
-            MUSE
+            MVP
           </Link>
 
           <div className="hidden md:block flex-1 max-w-sm">

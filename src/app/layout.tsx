@@ -13,8 +13,8 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "MUSE — Modern fashion for every moment",
-  description: "Shop modern fashion, statement pieces, and effortless everyday looks.",
+  title: "MVP — Modern fashion for every moment",
+  description: "Shop modern fashion, statement pieces and effortless everyday looks.",
   metadataBase: new URL(process.env.NEXTAUTH_URL || "http://localhost:3000"),
 };
 
@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <footer className="border-t border-line bg-ink text-paper">
             <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3 lg:px-8">
               <div>
-                <p className="font-serif text-2xl">MUSE</p>
+                <p className="font-serif text-2xl">MVP</p>
                 <p className="mt-3 max-w-xs text-sm leading-relaxed text-paper/70">
                   Considered pieces for everyday life, chosen with care.
                 </p>
